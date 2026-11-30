@@ -34,17 +34,32 @@ Deep learning models deployed offline on **Android, Raspberry Pi and Jetson Nano
 
 ## Open source
 
-**[Graphein](https://github.com/a-r-j/graphein)** — graph representations of protein structures · 4 merged PRs
+Contributing to **3 structural-biology libraries**:
+
+<p>
+<img src="https://img.shields.io/badge/projects-3-1565c0?style=flat-square" />
+<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+-user%3Asukhmansaran+-repo%3Aranjodh-kaur%2FMinor-Project&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20-user%3Asukhmansaran%20-repo%3Aranjodh-kaur%2FMinor-Project&label=pull%20requests&color=1565c0&style=flat-square" /></a>
+<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+is%3Amerged+-user%3Asukhmansaran+-repo%3Aranjodh-kaur%2FMinor-Project&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20is%3Amerged%20-user%3Asukhmansaran%20-repo%3Aranjodh-kaur%2FMinor-Project&label=merged&color=2ea043&style=flat-square" /></a>
+<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+is%3Aopen+-user%3Asukhmansaran&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20is%3Aopen%20-user%3Asukhmansaran&label=under%20review&color=00838f&style=flat-square" /></a>
+</p>
+
+**[Graphein](https://github.com/a-r-j/graphein)** — graph representations of protein structures · 5 merged PRs
 
 - Fixed PyTorch Geometric conversion misaligning edge features with `edge_index` — [#497](https://github.com/a-r-j/graphein/pull/497)
 - Fixed hydrogen-bond detection in `add_hydrogen_bond_interactions` — [#458](https://github.com/a-r-j/graphein/pull/458)
+- Fixed alternate-location conformers being mixed within a structure — [#515](https://github.com/a-r-j/graphein/pull/515)
 - Kept atom charges when saving PDB files — [#498](https://github.com/a-r-j/graphein/pull/498)
 - Fixed the extras flag on import messages — [#459](https://github.com/a-r-j/graphein/pull/459)
-- Under review: alternate-location conformer mixing — [#515](https://github.com/a-r-j/graphein/pull/515)
 
-**[BioPandas](https://github.com/BioPandas/biopandas)** — pandas tools for molecular structure files
+**[BioPandas](https://github.com/BioPandas/biopandas)** — pandas tools for molecular structure files · 3 PRs under review
 
-- Under review: Mol2 bond parsing — [#170](https://github.com/BioPandas/biopandas/pull/170) · `read_mol2` fix when ATOM ends the input — [#171](https://github.com/BioPandas/biopandas/pull/171)
+- Mol2 bond parsing — [#170](https://github.com/BioPandas/biopandas/pull/170)
+- `read_mol2` fix when the ATOM section ends the input — [#171](https://github.com/BioPandas/biopandas/pull/171)
+- `write_mmtf` single-letter codes and `impute_element` on pandas 3 — [#174](https://github.com/BioPandas/biopandas/pull/174)
+
+**[gemmi](https://github.com/project-gemmi/gemmi)** — macromolecular structure and crystallography library (C++/Python) · 1 PR under review
+
+- Fixed CIF syntax errors surfacing in Python as a generic `RuntimeError` on Clang/libc++ builds by exporting `pegtl::parse_error`'s type info from the shared library — [#488](https://github.com/project-gemmi/gemmi/pull/488)
 
 ---
 
