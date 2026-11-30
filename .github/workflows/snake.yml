@@ -28,7 +28,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd dist
+          # dist/ is created root-owned by the Docker-based snake action, so publish from a copy
+          out="$RUNNER_TEMP/snake-output"
+          mkdir -p "$out" && cp dist/*.svg "$out"/ && cd "$out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
