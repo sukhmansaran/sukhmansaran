@@ -105,13 +105,6 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/open--source%20projects-3-1565c0?style=flat-square&labelColor=1a1b27" />
-<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+-user%3Asukhmansaran+-repo%3Aranjodh-kaur%2FMinor-Project&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20-user%3Asukhmansaran%20-repo%3Aranjodh-kaur%2FMinor-Project&label=pull%20requests&color=1565c0&style=flat-square&labelColor=1a1b27" /></a>
-<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+is%3Amerged+-user%3Asukhmansaran+-repo%3Aranjodh-kaur%2FMinor-Project&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20is%3Amerged%20-user%3Asukhmansaran%20-repo%3Aranjodh-kaur%2FMinor-Project&label=merged&color=2ea043&style=flat-square&labelColor=1a1b27" /></a>
-<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+is%3Aopen+-user%3Asukhmansaran&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Asukhmansaran%20is%3Apr%20is%3Aopen%20-user%3Asukhmansaran&label=under%20review&color=00838f&style=flat-square&labelColor=1a1b27" /></a>
-</p>
-
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/github-snake.svg" />
@@ -120,7 +113,8 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/search?q=author%3Asukhmansaran+is%3Apr+-user%3Asukhmansaran+-repo%3Aranjodh-kaur%2FMinor-Project&type=pullrequests"><img width="49%" alt="Open-source contributions" src="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/oss-card.svg" /></a>
 </p>
 
 ---
