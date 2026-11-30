@@ -1,14 +1,19 @@
-<h1 align="center">Sukhmandeep Singh</h1>
-<h3 align="center">ML Engineer · Protein &amp; Antibody Design · Computational Biology</h3>
+<div align="center">
 
-<p align="center">
-I build the ML pipelines that turn protein models into design decisions: protein language models, structure prediction, candidate scoring and ranking, on HPC and cloud.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:203a43&height=200&section=header&text=Sukhmandeep%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%E2%80%A2%20Protein%20%26%20Antibody%20Design%20%E2%80%A2%20Computational%20Biology&descAlignY=58&descSize=18"/>
+
+<a href="https://github.com/sukhmansaran">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&multiline=true&width=700&height=60&lines=Building+ML+pipelines+that+turn+protein+models+into+design+decisions;Protein+language+models+%7C+Structure+prediction+%7C+Candidate+ranking;Open+to+full-time+roles+in+protein+design+%26+AI+drug+discovery" alt="Typing SVG" />
+</a>
+
+<p>
+<a href="mailto:sukhnansaran@gmail.com"><img src="https://img.shields.io/badge/Email-sukhnansaran%40gmail.com-2C5364?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/sukhmand-singh/"><img src="https://img.shields.io/badge/LinkedIn-sukhmand--singh-0f2027?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
-<p align="center">
-<b>Open to full-time roles in protein design and AI drug discovery · open to relocation</b><br>
-<a href="mailto:sukhnansaran@gmail.com">sukhnansaran@gmail.com</a> · <a href="https://www.linkedin.com/in/sukhmand-singh/">LinkedIn</a>
-</p>
+<p><i>Open to full-time roles in protein design and AI drug discovery · open to relocation</i></p>
+
+</div>
 
 ---
 
@@ -18,12 +23,12 @@ I build the ML pipelines that turn protein models into design decisions: protein
 In silico antibody and protein design. *Project details are under NDA.*
 
 - Built evaluation, filtering and ranking pipelines combining structure predictions with sequence- and structure-based scoring; on one antibody-design project this **narrowed ~1,500 generated candidates to a top 30** for experimental testing.
-- Integrated **protein language model and structure-prediction pipelines** into design workflows with computational biology and R&amp;D teams.
+- Integrated **protein language model and structure-prediction pipelines** into design workflows with computational biology and R&D teams.
 - Optimised GPU structure-prediction runs with batched inference and multi-worker CPU parallelism.
 - Deployed and orchestrated pipelines across **AWS, SLURM and Nextflow**, containerised with Docker.
 
 ### ML Research Engineer, NIT Warangal · Aug 2025 – Feb 2026
-Deep learning models deployed offline on **Android, Raspberry Pi and Jetson Nano**: 10–33 FPS, &lt;350 ms end-to-end latency, model size cut from 10 MB to ~3 MB with quantization. Mentored 10+ interns.
+Deep learning models deployed offline on **Android, Raspberry Pi and Jetson Nano**: 10–33 FPS, <350 ms end-to-end latency, model size cut from 10 MB to ~3 MB with quantization. Mentored 10+ interns.
 
 ---
 
@@ -64,12 +69,35 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 
 **Computational biology** — AlphaFold · ColabFold · ESM · ProteinMPNN · RFdiffusion · Biopython · PyMOL · Graphein · BioPandas
 
-**ML** — Python · PyTorch · TensorFlow · Hugging Face Transformers &amp; Diffusers · scikit-learn · XGBoost
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,aws,postgres,redis,fastapi,git&theme=dark" />
+</p>
 
-**HPC &amp; MLOps** — SLURM · Nextflow · AWS · Docker · batched GPU inference · ONNX · quantization
+**ML** — Python · PyTorch · TensorFlow · Hugging Face Transformers & Diffusers · scikit-learn · XGBoost
+
+**HPC & MLOps** — SLURM · Nextflow · AWS · Docker · batched GPU inference · ONNX · quantization
 
 **Backend** — FastAPI · PostgreSQL · Redis · Celery · pytest
 
 ---
 
+## GitHub activity
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sukhmansaran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukhmansaran&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<div align="center">
+
 Working on protein design, antibody engineering or ML for drug discovery? I'd love to talk: **sukhnansaran@gmail.com**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:203a43,50:2c5364,100:0f2027&height=120&section=footer"/>
+
+</div>
