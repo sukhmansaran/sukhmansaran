@@ -1,4 +1,8 @@
-name: Generate contribution snake
+name: Update profile assets
+
+# Builds the images the profile README loads from the `output` branch:
+#   github-snake.svg / github-snake-dark.svg  contribution snake
+#   oss-card.svg                              open-source contributions card
 
 on:
   schedule:
@@ -6,7 +10,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/snake.yml"]
+    paths:
+      - ".github/workflows/profile-assets.yml"
+      - ".github/scripts/**"
 
 permissions:
   contents: write
@@ -16,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
@@ -24,16 +32,26 @@ jobs:
             dist/github-snake.svg?palette=github-light
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push SVGs to the output branch
+      - name: Build open-source contributions card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          # PRs to a classmate's college project, not open source
+          EXCLUDE_REPOS: ranjodh-kaur/Minor-Project
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          python3 .github/scripts/oss_card.py "$RUNNER_TEMP/out/oss-card.svg"
+
+      - name: Push assets to the output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # dist/ is created root-owned by the Docker-based snake action, so publish from a copy
-          out="$RUNNER_TEMP/snake-output"
-          mkdir -p "$out" && cp dist/*.svg "$out"/ && cd "$out"
+          out="$RUNNER_TEMP/out"
+          cp dist/*.svg "$out"/ && cd "$out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -q -m "Update contribution snake"
+          git commit -q -m "Update profile assets"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
