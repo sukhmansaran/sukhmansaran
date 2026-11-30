@@ -84,8 +84,8 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 ## GitHub activity
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sukhmansaran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukhmansaran&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sukhmansaran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&line_height=24" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukhmansaran&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&card_width=467&langs_count=8" />
 </p>
 
 <p align="center">
