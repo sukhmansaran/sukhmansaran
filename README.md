@@ -67,17 +67,25 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 
 ## Tech stack
 
-**Computational biology** — AlphaFold · ColabFold · ESM · ProteinMPNN · RFdiffusion · Biopython · PyMOL · Graphein · BioPandas
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,aws,postgres,redis,fastapi,git&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,aws,docker,linux,bash,git,githubactions,anaconda,fastapi,postgres,redis,sqlite,nextjs,react,ts,flutter,androidstudio,raspberrypi,java&perline=11&theme=dark" />
 </p>
 
-**ML** — Python · PyTorch · TensorFlow · Hugging Face Transformers & Diffusers · scikit-learn · XGBoost
+**Computational biology** — AlphaFold · ColabFold · ESM · ProteinMPNN · RFdiffusion · Biopython · PyMOL · Graphein · BioPandas · PyTorch Geometric
 
-**HPC & MLOps** — SLURM · Nextflow · AWS · Docker · batched GPU inference · ONNX · quantization
+**ML & deep learning** — PyTorch · TensorFlow · scikit-learn · XGBoost · LightGBM · CatBoost · Hugging Face Transformers & Diffusers · SHAP · NumPy · pandas
 
-**Backend** — FastAPI · PostgreSQL · Redis · Celery · pytest
+**LLMs & RAG** — FAISS · ChromaDB · Pinecone · Ollama · sentence-transformers · Gemini & OpenAI embeddings · hybrid dense + BM25 retrieval · LoRA / DreamBooth fine-tuning
+
+**NLP & speech** — RoBERTa · VADER · Kokoro TTS · librosa · torchaudio
+
+**Edge AI & on-device inference** — NVIDIA Jetson Nano · Raspberry Pi · Android · Flutter · on-device SQLite caching · ONNX · model quantization
+
+**HPC & MLOps** — SLURM · Nextflow · AWS · Docker & Docker Compose · GitHub Actions CI · MLflow · Optuna · batched GPU inference · multi-worker CPU parallelism
+
+**Backend & web** — FastAPI · PostgreSQL · SQLModel · Alembic · Redis · Celery · pytest · Streamlit · Next.js · React
+
+**Languages & tooling** — Python · SQL · TypeScript · Bash · Java · Linux · Git · Conda · Selenium · BeautifulSoup
 
 ---
 
