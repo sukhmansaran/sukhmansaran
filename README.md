@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:203a43&height=200&section=header&text=Sukhmandeep%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%E2%80%A2%20Protein%20%26%20Antibody%20Design%20%E2%80%A2%20Computational%20Biology&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,50:1565c0,100:00838f&height=200&section=header&text=Sukhmandeep%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%E2%80%A2%20Protein%20%26amp%3B%20Antibody%20Design%20%E2%80%A2%20Computational%20Biology&descAlignY=58&descSize=18"/>
 
 <a href="https://github.com/sukhmansaran">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&multiline=true&width=700&height=60&lines=Building+ML+pipelines+that+turn+protein+models+into+design+decisions;Protein+language+models+%7C+Structure+prediction+%7C+Candidate+ranking;Open+to+full-time+roles+in+protein+design+%26+AI+drug+discovery" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2800&pause=1200&color=1F8ACB&center=true&vCenter=true&width=720&height=40&lines=Turning+protein+models+into+design+decisions;Protein+language+models+%C2%B7+Structure+prediction;Antibody+candidate+scoring+and+ranking;Open-source:+Graphein+%C2%B7+BioPandas;Open+to+protein+design+and+AI+drug+discovery+roles" alt="Typing SVG" />
 </a>
 
 <p>
@@ -85,11 +85,11 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 
 <p align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sukhmansaran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukhmansaran&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukhmansaran&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -98,6 +98,6 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 
 Working on protein design, antibody engineering or ML for drug discovery? I'd love to talk: **sukhnansaran@gmail.com**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:203a43,50:2c5364,100:0f2027&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00838f,50:1565c0,100:0b3d91&height=110&section=footer"/>
 
 </div>
