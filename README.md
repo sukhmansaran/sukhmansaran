@@ -89,6 +89,14 @@ Self-hosted RAG system with an autonomous crawler, change detection, verified-an
 </p>
 
 <p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/github-snake.svg" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/sukhmansaran/sukhmansaran/output/github-snake.svg" />
+</picture>
+</p>
+
+<p align="center">
 <img src="https://streak-stats.demolab.com/?user=sukhmansaran&theme=tokyonight&hide_border=true" />
 </p>
 
