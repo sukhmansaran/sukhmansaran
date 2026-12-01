@@ -40,7 +40,17 @@ jobs:
           EXCLUDE_REPOS: ranjodh-kaur/Minor-Project
         run: |
           mkdir -p "$RUNNER_TEMP/out"
-          python3 .github/scripts/oss_card.py "$RUNNER_TEMP/out/oss-card.svg"
+          card="$RUNNER_TEMP/out/oss-card.svg"
+          status=0
+          python3 .github/scripts/oss_card.py "$card" || status=$?
+          if [ "$status" -eq 3 ]; then
+            # GitHub search came back empty even after retries: keep yesterday's card
+            # rather than failing the run or publishing zeros.
+            echo "::warning::Search returned no PRs; keeping the previously published card"
+            curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/oss-card.svg" -o "$card"
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
 
       - name: Push assets to the output branch
         env:

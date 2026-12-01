@@ -12,12 +12,14 @@ Env:   GITHUB_TOKEN    optional, raises the search API rate limit
 import json
 import os
 import sys
+import time
 import urllib.parse
 import urllib.request
 from datetime import datetime
 from xml.sax.saxutils import escape
 
 USER = os.environ.get("GH_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "sukhmansaran"
+EXIT_NO_DATA = 3  # the workflow keeps the previously published card on this code
 EXCLUDE = {r.strip().lower() for r in os.environ.get("EXCLUDE_REPOS", "").split(",") if r.strip()}
 
 # tokyonight, as used by the streak card
@@ -26,23 +28,48 @@ FONT = '"Segoe UI", Ubuntu, sans-serif'
 
 
 def search_prs():
+    """Search can intermittently answer with zero or incomplete results under load,
+    so retry, alternating between the token and anonymous access."""
+    token = os.environ.get("GITHUB_TOKEN")
+    attempts = [token, None, token, None] if token else [None] * 4
+    for n, tok in enumerate(attempts, 1):
+        try:
+            items, incomplete = _search_once(tok)
+        except Exception as exc:  # network error, rate limit, 5xx
+            log(f"attempt {n} ({'token' if tok else 'anonymous'}): {exc}")
+            items, incomplete = [], True
+        else:
+            log(f"attempt {n} ({'token' if tok else 'anonymous'}): "
+                f"{len(items)} PRs, incomplete_results={incomplete}")
+        if items and not incomplete:
+            return items
+        if n < len(attempts):
+            time.sleep(15 * n)
+    return []
+
+
+def _search_once(token):
     query = f"author:{USER} is:pr -user:{USER}"
-    items, page = [], 1
+    items, page, incomplete = [], 1, False
     while True:
         url = "https://api.github.com/search/issues?" + urllib.parse.urlencode(
             {"q": query, "per_page": 100, "page": page})
         req = urllib.request.Request(url, headers={
             "Accept": "application/vnd.github+json", "User-Agent": "oss-card"})
-        token = os.environ.get("GITHUB_TOKEN")
         if token:
             req.add_header("Authorization", f"Bearer {token}")
         with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.load(resp)
+        incomplete = incomplete or bool(data.get("incomplete_results"))
         batch = data.get("items", [])
         items += batch
         if len(batch) < 100 or len(items) >= data.get("total_count", 0):
-            return items
+            return items, incomplete
         page += 1
+
+
+def log(msg):
+    print(msg, file=sys.stderr, flush=True)
 
 
 def summarize(items):
@@ -58,7 +85,8 @@ def summarize(items):
             "created": datetime.strptime(it["created_at"][:10], "%Y-%m-%d"),
         })
     if not prs:
-        raise SystemExit("no external pull requests found; refusing to publish an empty card")
+        log("no external pull requests found; refusing to publish an empty card")
+        raise SystemExit(EXIT_NO_DATA)
     return {
         "projects": len({p["repo"] for p in prs}),
         "total": len(prs),
