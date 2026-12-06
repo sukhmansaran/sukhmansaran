@@ -101,6 +101,8 @@ def collect():
     contributed |= search_repos("issues", f"author:{USER} type:pr created:>={since}",
                                 lambda it: it["repository_url"].split("/repos/", 1)[1])
     name = (api(f"/users/{USER}").get("name") or USER).strip()
+    # like GitHub's own "contributed to": other people's repositories only
+    contributed = {r for r in contributed if r.split("/", 1)[0].lower() != USER.lower()}
     return {"name": name, "stars": stars, "commits": commits, "prs": prs, "issues": issues,
             "contributed": len(contributed), "langs": langs}
 
