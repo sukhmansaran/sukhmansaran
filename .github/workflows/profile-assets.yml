@@ -3,6 +3,7 @@ name: Update profile assets
 # Builds the images the profile README loads from the `output` branch:
 #   github-snake.svg / github-snake-dark.svg  contribution snake
 #   oss-card.svg                              open-source contributions card
+#   stats-card.svg / langs-card.svg           GitHub stats and top languages
 
 on:
   schedule:
@@ -48,6 +49,26 @@ jobs:
             # rather than failing the run or publishing zeros.
             echo "::warning::Search returned no PRs; keeping the previously published card"
             curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/oss-card.svg" -o "$card"
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+
+      - name: Build stats and languages cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          HIDE_LANGS: Jupyter Notebook
+        run: |
+          out="$RUNNER_TEMP/out"
+          mkdir -p "$out"
+          status=0
+          python3 .github/scripts/stats_cards.py "$out/stats-card.svg" "$out/langs-card.svg" || status=$?
+          if [ "$status" -eq 3 ]; then
+            # API trouble: keep the last published cards rather than failing or showing zeros.
+            echo "::warning::Could not fetch stats; keeping the previously published cards"
+            for f in stats-card.svg langs-card.svg; do
+              curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/$f" -o "$out/$f" || true
+            done
           elif [ "$status" -ne 0 ]; then
             exit "$status"
           fi
